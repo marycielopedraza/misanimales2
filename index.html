@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐾 Mis Animales Favoritos 🐾</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Mis Compañeros Favoritos del Reino Animal</h1>
+        <p class="subtitle">¡Conoce un poco más sobre ellos!</p>
+    </header>
+
+    <main class="grid-container">
+        
+        <section class="animal-card" data-animal="perro">
+            <h2>El Perro 🐕</h2>
+            <div class="image-container">
+                <img src="
+https://abcpethouse.com/wp-content/uploads/2023/06/Diseno-sin-titulo-2023-06-04T220100.321.png
+" alt="Imagen de un perro amigable"> 
+            </div>
+            <p>El **mejor amigo del hombre**, conocido por su lealtad inquebrantable, su energía y su gran capacidad para aprender trucos. Siempre listos para jugar.</p>
+            <button onclick="toggleCuriosidad('detalle-perro')">Ver Curiosidad</button>
+            <p class="detalle-oculto" id="detalle-perro">Curiosidad: Pueden oler cosas que ocurrieron hace días y su sentido del oído es cuatro veces mejor que el nuestro.</p>
+        </section>
+
+        <section class="animal-card" data-animal="gato">
+            <h2>El Gato 🐈</h2>
+            <div class="image-container">
+                <img src="
+https://www.anicura.es/cdn-cgi/image/f=auto,fit=cover,w=640,h=640,g=auto,sharpen=1/AdaptiveImages/powerinit/52437/_SNI2031.jpg?stamp=a2efc90c9d13cd9fdc0f5f7a2e3b2231238dc8cf
+" alt="Imagen de un gato elegante">
+            </div>
+            <p>Criaturas **independientes y elegantes**, famosas por sus siete vidas y su habilidad para aterrizar de pie. Son maestros en la siesta y el ronroneo.</p>
+            <button onclick="toggleCuriosidad('detalle-gato')">Ver Curiosidad</button>
+            <p class="detalle-oculto" id="detalle-gato">Curiosidad: El ronroneo no solo significa felicidad; también puede ser una forma de autocuración cuando están nerviosos.</p>
+        </section>
+
+        <section class="animal-card" data-animal="conejo">
+            <h2>El Conejo 🐇</h2>
+            <div class="image-container">
+                <img src="
+https://www.conejos.wiki/Imagenes/imagen-tierna-de-un-conejo-domestico.jpg
+" alt="Imagen de un conejo adorable">
+            </div>
+            <p>Adorables animales de orejas largas y colas esponjosas. Son herbívoros rápidos que se comunican mediante pisotones en el suelo para alertar al grupo.</p>
+            <button onclick="toggleCuriosidad('detalle-conejo')">Ver Curiosidad</button>
+            <p class="detalle-oculto" id="detalle-conejo">Curiosidad: ¡Sus dientes nunca dejan de crecer! El conejo los desgasta constantemente al masticar heno y vegetales.</p>
+        </section>
+
+        <section class="animal-card" data-animal="hamster">
+            <h2>El Hámster 🐹</h2>
+            <div class="image-container">
+                <img src="
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1-7KdvqH0_gTqhmvvzHaB5rmn6lTFBloXZw&s
+" alt="Imagen de un hámster juguetón">
+            </div>
+            <p>Pequeños y rápidos roedores nocturnos. Son famosos por sus **bolsas en las mejillas** donde almacenan comida para transportarla a su madriguera.</p>
+            <button onclick="toggleCuriosidad('detalle-hamster')">Ver Curiosidad</button>
+            <p class="detalle-oculto" id="detalle-hamster">Curiosidad: Son excelentes corredores. En una noche, pueden recorrer la distancia equivalente a un maratón en su rueda.</p>
+        </section>
+
+        <section class="animal-card" data-animal="pollito">
+            <h2>El Pollito Amarillo 🐤</h2>
+            <div class="image-container">
+                <img src="
+https://i.pinimg.com/736x/ed/b4/0f/edb40f1ba01806fd02f7ae7ed63ecdeb.jpg
+" alt="Imagen de un pollito tierno">
+            </div>
+            <p>Símbolo de la **primavera y la ternura**. Estas pequeñas crías son curiosas y siguen instintivamente a su madre (o al primer ser que ven al nacer).</p>
+            <button onclick="toggleCuriosidad('detalle-pollito')">Ver Curiosidad</button>
+            <p class="detalle-oculto" id="detalle-pollito">Curiosidad: Nacen con la capacidad de reconocer y responder a la voz de su madre incluso antes de salir del cascarón.</p>
+        </section>
+
+        <section class="animal-card" data-animal="liron">
+            <h2>El Lirón 😴</h2>
+            <div class="image-container">
+                <img src="
+https://misanimales.com/wp-content/uploads/2020/04/lirones-comunes-careto.jpg
+" alt="Imagen de un lirón durmiendo">
+            </div>
+            <p>Conocidos como los **campeones de la hibernación**. Estos roedores duermen gran parte del año, pasando hasta 7 meses en un profundo sueño.</p>
+            <button onclick="toggleCuriosidad('detalle-liron')">Ver Curiosidad</button>
+            <p class="detalle-oculto" id="detalle-liron">Curiosidad: ¡Su nombre en español proviene de la palabra 'liebre' con el sufijo que indica gran tamaño!</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proyecto de Animales Favoritos para mi Maestro | Desarrollado con 💖 en VS Code</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

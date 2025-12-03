@@ -1,0 +1,132 @@
+/* 1. Reset Básico y Fuente */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 2. Estilos del Encabezado (Header) */
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5em;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+/* 3. Contenedor Principal (Grid) */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 4. Estilos de las Tarjetas de Animales */
+.animal-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-top: 5px solid #3498db;
+    overflow: hidden;
+}
+
+.animal-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.animal-card h2 {
+    color: #e74c3c;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 5px;
+}
+
+/* Estilos de Imagen */
+.image-container {
+    width: 100%;
+    height: 200px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* 5. Estilos del Botón */
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+    margin-bottom: 15px;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* 6. ESTILOS DE CORRECCIÓN PARA OCULTAR LA CURIOSIDAD */
+.detalle-oculto {
+    /* Estado INICIAL: Oculto y colapsado */
+    opacity: 0;
+    height: 0;
+    padding: 0 10px; /* Colapsa el padding vertical */
+    overflow: hidden;
+    margin-top: 0; /* Colapsa el margen superior */
+    
+    background-color: #f1f8e9;
+    border-left: 5px solid #8bc34a;
+    border-radius: 5px;
+    font-style: italic;
+    
+    /* Transición para el efecto suave */
+    transition: opacity 0.3s ease-in-out, height 0.3s ease-in-out, padding 0.3s ease-in-out, margin 0.3s ease-in-out;
+}
+
+/* CLASE QUE SE APLICA CON JAVASCRIPT para MOSTRAR la curiosidad */
+.detalle-visible {
+    /* Estado FINAL: Visible y expandido */
+    opacity: 1;
+    height: auto; 
+    padding: 10px; /* Restablece el padding vertical */
+    margin-top: 15px; /* Restablece el margen superior */
+}
+
+/* 7. Estilos del Pie de Página (Footer) */
+footer {
+    background-color: #34495e;
+    color: #ecf0f1;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
